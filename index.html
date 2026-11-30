@@ -298,7 +298,7 @@
                     <div class="feature-box">
                         <h3>Predictable Support</h3>
                         <p>
-                            Enjoy consistent monthly support and priority scheduling for your appointments.
+                            Enjoy consistent support and appointment scheduling based on your membership plan.
                         </p>
                     </div>
 
@@ -334,7 +334,40 @@
                     </p>
                 </div>
 
-                <div class="two-column-grid">
+                <div class="membership-plans-grid">
+
+                    <!-- Core Support Membership Plan -->
+                    <div class="plan-card">
+                        <h3>Core Support Membership Plan</h3>
+
+                        <p class="price">$99<span>/month</span></p>
+
+                        <ul>
+                            <li><strong>One deep-dive visit per quarter:</strong> A 45-minute telemedicine visit every three months to review your progress, make any needed adjustments, revisit your health goals, and provide encouragement and accountability to help you stay on track.</li>
+                            <li><strong>Ongoing portal support:</strong> You will still have portal access for quick questions between our visits, up to two message replies per month.</li>
+                            <li><strong>Continued discounts:</strong> You will retain access to discounted labs and receive a 10% discount on all supplements.</li>
+                        </ul>
+
+                        <div class="payment-buttons">
+                            <a href="https://square.link/u/Ef0zp1QY"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="button button-primary">
+                                Subscribe Monthly
+                            </a>
+
+                            <a href="https://square.link/u/ZesrYrB0"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="button button-secondary">
+                                Pay Annually &amp; Save
+                            </a>
+
+                            <p class="save-note">
+                                $1,089/year. Pay for 11 months, get 1 free, and we waive the $150 onboarding fee.
+                            </p>
+                        </div>
+                    </div>
 
                     <!-- Essential Care Plan -->
                     <div class="plan-card">
@@ -378,7 +411,7 @@
                     </div>
 
                     <!-- Intensive Support Plan -->
-                    <div class="plan-card featured">
+                    <div class="plan-card">
                         <h3>Intensive Support</h3>
 
                         <p class="price">$295<span>/month</span></p>
@@ -472,7 +505,7 @@
                     <li>
                         <strong>Explore Your Membership Options</strong>
                         <p>
-                            Review the Essential Care and Intensive Support plans to see which level of care best fits your needs.
+                            Review the Core Support, Essential Care, and Intensive Support plans to see which level of care best fits your needs.
                         </p>
                     </li>
 
@@ -524,7 +557,7 @@
                         method="POST"
                         data-netlify="true"
                         netlify-honeypot="bot-field"
-                        action="/thank-you.html"
+                         action="/thank-you.html"
                     >
                         <input
                             type="hidden"
@@ -612,6 +645,17 @@
                             <legend>
                                 Which membership are you interested in?
                             </legend>
+
+                            <label class="membership-radio">
+                                <input
+                                    type="radio"
+                                    name="membership-interest"
+                                    value="Core Support"
+                                >
+                                <span>
+                                    Core Support — $99/month
+                                </span>
+                            </label>
 
                             <label class="membership-radio">
                                 <input
@@ -722,7 +766,7 @@
                         <details>
                             <summary>How does messaging work?</summary>
                             <p>
-                                Messages are for brief questions I can answer in 2-3 minutes. Anything more in-depth will be addressed in our next visit. Essential Care: up to 2 replies/month. Intensive Support: up to 5 replies/month.
+                                Messages are for brief questions I can answer in 2-3 minutes. Anything more in-depth will be addressed in our next visit. Core Support and Essential Care: up to 2 replies/month. Intensive Support: up to 5 replies/month.
                             </p>
                         </details>
 
@@ -739,7 +783,7 @@
                         <h2>Order Supplements</h2>
 
                         <p>
-                            Members receive a 20-25% discount. Order professional-grade supplements directly through my Fullscript dispensary.
+                            Members receive a 10–25% discount, depending on their membership plan. Order professional-grade supplements directly through my Fullscript dispensary.
                         </p>
 
                         <a
